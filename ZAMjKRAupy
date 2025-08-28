@@ -1,0 +1,18 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def is_even(number):
+    if number % 2 == 0:
+        return True
+    else:
+        return False
+
+random_number = generate_random_number()
+print("Random number:", random_number)
+
+if is_even(random_number):
+    print("The random number is even.")
+else:
+    print("The random number is odd.")
